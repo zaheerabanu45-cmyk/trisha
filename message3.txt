@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 welcome to the world 
+=======
+welcome git and git hub
+>>>>>>> feature-branch
